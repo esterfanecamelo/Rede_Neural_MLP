@@ -1,0 +1,2 @@
+learning_rate,momentum,loss_final,acuracia_treinamento,epocas_executadas,atingiu_loss_0_001,epoca_loss_0_001,tempo_segundos
+0.1,0.9,0.1671301760873779,0.9378608166264302,50,False,,0.9394485950469971
