@@ -1,0 +1,2 @@
+quantidade_atributos,atributos_usados,topologia,learning_rate,momentum,loss_treinamento,loss_validacao,acuracia_treinamento,acuracia_validacao,f1_treinamento,f1_validacao,tempo_segundos,epocas
+14,"Area, Perimeter, MajorAxisLength, MinorAxisLength, AspectRation, Eccentricity, ConvexArea, EquivDiameter, roundness, Compactness, ShapeFactor1, ShapeFactor2, ShapeFactor3, ShapeFactor4","(100,)",0.1,0.9,0.1791155757311414,0.19434886496293788,0.9346069066862601,0.9319294809010774,0.9345237150598846,0.9317157012799828,1.196828842163086,50
